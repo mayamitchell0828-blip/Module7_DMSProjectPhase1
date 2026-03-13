@@ -1,0 +1,5 @@
+1|Umbreon VMAX|Pokemon|Ultra Rare|Excellent|95.5|2021|1
+2|Kaido Leader|One Piece|Super Rare|Good|21.75|2023|2
+3|Obelisk The Tormentor|Yu-Gi-Oh!|Legendary|Excellent|60.0|2004|1
+5|Boa Hancock SR|One Piece|Super Rare|Excellent|24.99|2023|2
+6|Example2|ExampleSeries2|Rare|Excellent|0.01|11111111|2
